@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MarsRover.Communication/MarsRover.Communication.csproj" Id="be5cdf46-48dd-46d2-8478-dfb69de28346" />
+  <Project Path="MarsRover.MissionControl/MarsRover.MissionControl.csproj" Id="729f1705-0574-43bf-809f-6114547511cf" />
+  <Project Path="MarsRover.Rover/MarsRover.Rover.csproj" Id="f47a0c4c-a558-4f9d-a6b8-25d6dcb37ee3" />
+  <Project Path="MarsRover/MarsRover.Topology.csproj" />
+</Solution>
